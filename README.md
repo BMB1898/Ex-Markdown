@@ -1,3 +1,3 @@
 # Ex-Markdown
 
-## HashtagHashtag
+## Apenas um exercício prático para a criação de um repositório README
